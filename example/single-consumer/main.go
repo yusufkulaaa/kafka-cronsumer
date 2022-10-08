@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"kafka-exception-iterator/internal/config"
 	"kafka-exception-iterator/internal/exception"
 	"kafka-exception-iterator/internal/message"
@@ -23,8 +22,8 @@ func main() {
 	applicationConfig.Print()
 
 	var consumeFn exception.ConsumeFn = func(message message.Message) error {
-		pp.Printf("Message received: %#v \n", message)
-		return fmt.Errorf("may day may day !! ")
+		pp.Printf("Consumer > Message received: %s\n", string(message.Value))
+		return nil
 	}
 
 	handler := exception.NewKafkaExceptionHandler(applicationConfig.Kafka, consumeFn, true)
