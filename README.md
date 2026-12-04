@@ -215,3 +215,11 @@ Please adhere to this project's `code of conduct`.
 - [jq](https://stedolan.github.io/jq/)
 - [golangci-lint](https://github.com/golangci/golangci-lint)
 - [Kafka Console Producer](https://kafka.apache.org/quickstart)
+
+## Portfolio edition
+
+For this portfolio edition, OpenAI Codex assisted Yusuf Kula with provenance documentation and the removal of private contact details and any machine-local paths found in the copied history. Some commit IDs differ from the upstream history.
+
+[Source repository](https://github.com/chipontix/kafka-cronsumer)
+
+The original project is [Trendyol/kafka-cronsumer](https://github.com/Trendyol/kafka-cronsumer). This edition includes the offset commit fix from the source fork.
